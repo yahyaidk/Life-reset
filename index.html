@@ -1,16 +1,430 @@
-<!doctype html>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Life Reset System</title>
-<style>
-body{background:#0b0907;color:#f3eee4;font:18px/1.6 Georgia,serif;text-align:center;max-width:520px;margin:auto;padding:24px}
-h1,h2{color:#e8bd62;line-height:1.2}
-a{display:block;background:#e8bd62;color:#000;padding:16px;border-radius:40px;font-weight:bold;text-decoration:none;margin:24px 0}
-</style>
-<p>Another day. Same habits. Same results.</p>
-<h1>The Life Reset System</h1>
-<h2>You don’t need more motivation. You need a system.</h2>
-<a href="https://allaouiyahya.gumroad.com/l/life-reset-system">Get yours </a>
-<h2>What’s inside</h2>
-<p>Daily planner<br>Habit tracker<br>Monthly budget<br>Goal setting pages<br>30-day Life Reset challenge</p>
-<a href="https://allaouiyahya.gumroad.com/l/life-reset-system">Start your reset</a>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Life Reset System — 30-Day Reset, Planner &amp; Trackers</title>
+  <meta name="description" content="You don't need more motivation. You need a system. Get the 30-day Life Reset challenge, daily planner, habit tracker, and monthly budget for $9.99." />
+  <script src="https://gumroad.com/js/gumroad.js"></script>
+  <style>
+    :root {
+      --bg: #f6f7f5;
+      --surface: #ffffff;
+      --text: #141816;
+      --muted: #525d57;
+      --accent: #166534;
+      --accent-hover: #14532d;
+      --border: #dfe4e0;
+      --badge-bg: #dcfce7;
+      --badge-text: #166534;
+      --soft-bg: #eef2ef;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      padding: 20px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo {
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+    }
+
+    .header-badge {
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .hero {
+      padding: 48px 0 36px;
+      text-align: center;
+    }
+
+    .top-line {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 6vw, 2.85rem);
+      line-height: 1.12;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 14px;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 540px;
+      margin: 0 auto 28px;
+    }
+
+    .cta-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 15px 32px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(22, 101, 52, 0.2);
+      transition: background 0.15s ease, transform 0.1s ease;
+      width: 100%;
+      max-width: 340px;
+    }
+
+    .btn:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .price-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .price-strike {
+      text-decoration: line-through;
+      opacity: 0.7;
+      margin-right: 4px;
+    }
+
+    .trust-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 18px;
+      margin-top: 24px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    section {
+      padding: 36px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
+      text-align: center;
+    }
+
+    .preview-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    }
+
+    .preview-header {
+      background: #141816;
+      color: #ffffff;
+      padding: 12px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .preview-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      padding: 20px;
+    }
+
+    @media (max-width: 560px) {
+      .preview-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .preview-box {
+      background: var(--soft-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      font-size: 0.88rem;
+    }
+
+    .preview-box h4 {
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .preview-box ul {
+      list-style: none;
+      display: grid;
+      gap: 6px;
+    }
+
+    .preview-box li::before {
+      content: "✓ ";
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .preview-note {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+      padding: 0 20px 16px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    @media (max-width: 560px) {
+      .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .card-title {
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 10px;
+    }
+
+    .faq-q {
+      font-weight: 700;
+      font-size: 0.96rem;
+      margin-bottom: 4px;
+    }
+
+    .faq-a {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .final-cta {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 24px;
+      text-align: center;
+      margin: 20px 0 48px;
+    }
+
+    .final-cta h2 {
+      margin-bottom: 8px;
+    }
+
+    .final-cta p {
+      color: var(--muted);
+      margin-bottom: 22px;
+      font-size: 0.98rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 0 40px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="logo">The Life Reset System</div>
+      <div class="header-badge">30-Day System</div>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="top-line">Another day. Same habits. Same results.</div>
+        <span class="eyebrow">Structure Over Willpower</span>
+        <h1>You don’t need more motivation. You need a system.</h1>
+        <p class="subtitle">
+          A practical <strong>30-day reset</strong> with daily structure, habit tracking, monthly budgeting, and goal pages—so you stop starting over every Monday.
+        </p>
+
+        <div class="cta-wrap">
+          <a class="btn" data-gumroad-overlay-checkout="true" href="YOUR_LIFE_RESET_GUMROAD_LINK_HERE">
+            Start Your Reset — $9.99
+          </a>
+          <div class="price-note">
+            <span class="price-strike">$19</span> <strong>$9.99 one-time</strong> • No subscription • Instant download
+          </div>
+        </div>
+
+        <div class="trust-bar">
+          <span>✓ 30-day challenge</span>
+          <span>✓ Daily &amp; monthly pages</span>
+          <span>✓ Phone &amp; printable ready</span>
+        </div>
+      </div>
+
+      <section>
+        <h2>How the system works</h2>
+        <div class="preview-card">
+          <div class="preview-header">
+            <span>INSIDE THE RESET</span>
+            <span>Days 1–30 Framework</span>
+          </div>
+          <div class="preview-grid">
+            <div class="preview-box">
+              <h4>Daily &amp; Habit Loops</h4>
+              <ul>
+                <li>Top 1–3 priorities (no bloated lists)</li>
+                <li>Screen-time &amp; focus check-ins</li>
+                <li>Evening shutdown routine</li>
+              </ul>
+            </div>
+            <div class="preview-box">
+              <h4>Money &amp; Direction</h4>
+              <ul>
+                <li>Monthly budget snapshot</li>
+                <li>90-day goal breakdown</li>
+                <li>Weekly reset review prompts</li>
+              </ul>
+            </div>
+          </div>
+          <p class="preview-note">Built to take 5–10 minutes a day so you actually stick with it past Week 1.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>What’s inside</h2>
+        <div class="cards">
+          <div class="card">
+            <div class="card-title">Daily Planner</div>
+            <p>Clean daily blocks to separate high-leverage tasks from busywork.</p>
+          </div>
+          <div class="card">
+            <div class="card-title">Habit Tracker</div>
+            <p>Visual streaks for routines, sleep, and focus without overcomplicating it.</p>
+          </div>
+          <div class="card">
+            <div class="card-title">Monthly Budget</div>
+            <p>Track income, fixed bills, and spending leaks in one clear view.</p>
+          </div>
+          <div class="card">
+            <div class="card-title">Goal Setting &amp; 30-Day Challenge</div>
+            <p>Step-by-step reset prompts to rebuild momentum and finish what you start.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Good to know</h2>
+        <div class="faq-item">
+          <div class="faq-q">When do I get access?</div>
+          <div class="faq-a">Right after checkout on Gumroad—instant download plus a receipt email with your files.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Do I need to do every page perfectly?</div>
+          <div class="faq-a">No. Miss a day, reset on the next block, and keep moving—the system is built for real schedules.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Is this a recurring subscription?</div>
+          <div class="faq-a">No. One-time $9.99 payment with no monthly fees.</div>
+        </div>
+      </section>
+
+      <div class="final-cta">
+        <h2>Reset your next 30 days.</h2>
+        <p>Instant download. One-time payment of $9.99.</p>
+        <div class="cta-wrap">
+          <a class="btn" data-gumroad-overlay-checkout="true" href="YOUR_LIFE_RESET_GUMROAD_LINK_HERE">
+            Get Yours — $9.99
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      The Life Reset System • Instant Digital Download
+    </footer>
+  </div>
+
+</body>
+</html>
